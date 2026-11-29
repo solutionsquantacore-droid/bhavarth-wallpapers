@@ -138,5 +138,15 @@
     "audioUrl": "https://raw.githubusercontent.com/solutionsquantacore-droid/bhavarth-wallpapers/main/mantras/shree_shivay_namastubhyam.mp3",
     "lyrics": "श्री शिवाय नमस्तुभ्यं",
     "lyricsEnglish": "Shree Shivay Namastubhyam"
+  },
+  {
+    "id": "maha_mrityunjaya_mantra",
+    "name": "Maha Mrityunjaya Mantra",
+    "nameHindi": "महामृत्युंजय मंत्र",
+    "description": "Powerful Shiva mantra for healing, protection, mental resilience, and spiritual liberation (moksha).",
+    "descriptionHindi": "कष्ट निवारण, सुरक्षा, मानसिक दृढ़ता और आध्यात्मिक मुक्ति (मोक्ष) के लिए शक्तिशाली शिव मंत्र।",
+    "audioUrl": "https://raw.githubusercontent.com/solutionsquantacore-droid/bhavarth-wallpapers/main/mantras/Mahamrityunjay_Mantra.mp3",
+    "lyrics": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् । उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात् ॥",
+    "lyricsEnglish": "Om Trimbakam Yajamahe Sugandhi Pushtivardhanam. Urvarukamiv Bandhananmrityormukshiya Maamritat ॥"
   }
 ]
