@@ -10,16 +10,6 @@
     "lyricsEnglish": "Om Bhur Bhuva Swaha, Tat Savitur Varenyam, Bhargo Devasya Dheemahi, Dhiyo Yo Nah Prachodayat."
   },
   {
-    "id": "mahamrityunjaya",
-    "name": "Mahamrityunjaya Mantra",
-    "nameHindi": "महामृत्युंजय मंत्र",
-    "description": "Shiva's great death-conquering mantra.",
-    "descriptionHindi": "भगवान शिव का मोक्ष और आरोग्य प्रदाता मंत्र।",
-    "audioUrl": "https://raw.githubusercontent.com/solutionsquantacore-droid/bhavarth-wallpapers/main/mantras/mahamrityunjaya.mp3",
-    "lyrics": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात्॥",
-    "lyricsEnglish": "Om Tryambakam Yajamahe Sugandhim Pushti-Vardhanam, Urvarukamiva Bandhanan Mrityor Mukshiya Maamritat."
-  },
-  {
     "id": "om_namah_shivaya",
     "name": "Om Namah Shivaya",
     "nameHindi": "ॐ नमः शिवाय",
